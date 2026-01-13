@@ -1,0 +1,10 @@
+import streamlit as st
+
+st.title("Simple AI Chatbot")
+
+st.write("Hello! This is my final project chatbot.")
+
+msg = st.text_input("Type something")
+
+if msg:
+    st.write("Bot:", "Nice to meet you!")
